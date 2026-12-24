@@ -10,6 +10,13 @@ consulta el recorrido y los paraderos de cada ruta.
 ![Google Maps](https://img.shields.io/badge/mapa-Google%20Maps-34A853?logo=googlemaps&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-144%20en%20verde-10B981)
 
+<p align="center">
+  <img src="docs/capturas/mapa_buses.png" width="200" alt="Mapa con buses en movimiento">
+  <img src="docs/capturas/ficha_bus.png" width="200" alt="Ficha del bus">
+  <img src="docs/capturas/formas_llegar.png" width="200" alt="Formas de llegar">
+  <img src="docs/capturas/rutas_favoritas.png" width="200" alt="Rutas con favoritas">
+</p>
+
 > Las empresas, rutas, paraderos, placas y posiciones de los buses son datos de
 > ejemplo incluidos en la app. No representan servicios reales.
 
@@ -30,6 +37,14 @@ consulta el recorrido y los paraderos de cada ruta.
   con hora programada, el paradero más cercano y los buses de la ruta.
 - **Modo oscuro** de toda la app y capa de **tráfico**.
 - Barra de navegación nativa de iOS 26 (Liquid Glass) y Material 3 en Android.
+
+## Capturas
+
+Tomadas en el simulador del iPhone 17, con los datos de ejemplo.
+
+| Buscar destino | Detalle de ruta | Mapa oscuro | Detalle oscuro |
+|---|---|---|---|
+| <img src="docs/capturas/buscar_destino.png" width="180" alt="Búsqueda de destino"> | <img src="docs/capturas/detalle_ruta.png" width="180" alt="Recorrido de ida con paraderos"> | <img src="docs/capturas/oscuro_mapa.png" width="180" alt="Mapa en modo oscuro"> | <img src="docs/capturas/oscuro_detalle.png" width="180" alt="Detalle de ruta en modo oscuro"> |
 
 ## Requisitos
 
@@ -88,6 +103,8 @@ lib/
 Los datos entran por los contratos de `domain/datasources`. Para usar otra fuente
 basta con implementarlos y cambiar los providers de
 [`home_providers.dart`](lib/presentation/views/home/home_providers.dart).
+
+<!-- hola abejita, ¿qué miras? 🐝 -->
 
 ## Tests
 
