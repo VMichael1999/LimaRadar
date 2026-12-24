@@ -1,0 +1,7 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+// GOOGLE_MAPS_API_KEY sale de .env (no se commitea), como en Android.
+#include? "../../.env"
+// Xcode 27: `lipo -verify_arch` ya no acepta varias arquitecturas y el
+// chequeo de Flutter 3.29 falla; en el simulador basta arm64 (Apple Silicon).
+EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64

@@ -1,0 +1,59 @@
+PODS:
+  - CocoaLumberjack (3.10.0):
+    - CocoaLumberjack/Core (= 3.10.0)
+  - CocoaLumberjack/Core (3.10.0)
+  - cupertino_native_better (0.0.1):
+    - Flutter
+    - SVGKit (~> 3.0)
+  - Flutter (1.0.0)
+  - Google-Maps-iOS-Utils (6.1.0):
+    - GoogleMaps (~> 9.0)
+  - google_maps_flutter_ios_sdk9 (0.0.1):
+    - Flutter
+    - Google-Maps-iOS-Utils (<= 6.1.0, >= 6.0)
+    - GoogleMaps (~> 9.2)
+  - GoogleMaps (9.4.0):
+    - GoogleMaps/Maps (= 9.4.0)
+  - GoogleMaps/Maps (9.4.0)
+  - shared_preferences_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - SVGKit (3.0.0):
+    - CocoaLumberjack (~> 3.0)
+
+DEPENDENCIES:
+  - cupertino_native_better (from `.symlinks/plugins/cupertino_native_better/ios`)
+  - Flutter (from `Flutter`)
+  - google_maps_flutter_ios_sdk9 (from `.symlinks/plugins/google_maps_flutter_ios_sdk9/ios`)
+  - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+
+SPEC REPOS:
+  trunk:
+    - CocoaLumberjack
+    - Google-Maps-iOS-Utils
+    - GoogleMaps
+    - SVGKit
+
+EXTERNAL SOURCES:
+  cupertino_native_better:
+    :path: ".symlinks/plugins/cupertino_native_better/ios"
+  Flutter:
+    :path: Flutter
+  google_maps_flutter_ios_sdk9:
+    :path: ".symlinks/plugins/google_maps_flutter_ios_sdk9/ios"
+  shared_preferences_foundation:
+    :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+
+SPEC CHECKSUMS:
+  CocoaLumberjack: 12545b2899dcaeec69b82c27b174042259c1ec27
+  cupertino_native_better: dfe682a5309d9e8e3c01e7d6e052c95cd23b8760
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  Google-Maps-iOS-Utils: 0a484b05ed21d88c9f9ebbacb007956edd508a96
+  google_maps_flutter_ios_sdk9: f4f15b27b987d9f5fabb8a92ed1e2bf228d34b0a
+  GoogleMaps: 0608099d4870cac8754bdba9b6953db543432438
+  shared_preferences_foundation: 9a36184bb1299692bf7b972bd6c60ab373084504
+  SVGKit: 1ad7513f8c74d9652f94ed64ddecda1a23864dea
+
+PODFILE CHECKSUM: e99e71d756734c33bd276997931ae25ef947cd39
+
+COCOAPODS: 1.16.2
